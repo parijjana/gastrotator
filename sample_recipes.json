@@ -1,0 +1,20 @@
+[
+  {
+    "dish_name": "Margherita Pizza",
+    "category": "Italian Vegetarian",
+    "ingredients": "Pizza dough (1 ball)\n200g mozzarella cheese, sliced\n200g tomato sauce\n10-12 fresh basil leaves\n2 tbsp olive oil\nSalt to taste\nFresh oregano (optional)",
+    "recipe": "1. Preheat oven to 250°C (480°F) or as hot as it will go\n2. Roll out pizza dough on a floured surface to desired thickness\n3. Transfer dough to a pizza pan or baking sheet\n4. Spread tomato sauce evenly over the dough, leaving a 1cm border\n5. Arrange mozzarella slices evenly on top of the sauce\n6. Drizzle with olive oil and sprinkle with salt\n7. Bake for 10-12 minutes until crust is golden and cheese is bubbly\n8. Remove from oven and immediately top with fresh basil leaves\n9. Add oregano if desired\n10. Slice and serve hot"
+  },
+  {
+    "dish_name": "Greek Salad",
+    "category": "Greek Vegetarian",
+    "ingredients": "4 large tomatoes, cut into wedges\n1 cucumber, sliced\n1 red onion, thinly sliced\n1 green bell pepper, cut into rings\n200g feta cheese, cubed\n1/2 cup Kalamata olives\n3 tbsp extra virgin olive oil\n1 tbsp red wine vinegar\n1 tsp dried oregano\nSalt and pepper to taste",
+    "recipe": "1. Cut tomatoes into wedges and place in a large bowl\n2. Add sliced cucumber, onion rings, and bell pepper\n3. Add Kalamata olives to the bowl\n4. Drizzle with olive oil and red wine vinegar\n5. Sprinkle with dried oregano, salt, and pepper\n6. Toss gently to combine all ingredients\n7. Top with cubed feta cheese\n8. Serve immediately at room temperature\n9. Best enjoyed fresh, do not refrigerate\n10. Optionally garnish with extra oregano"
+  },
+  {
+    "dish_name": "Vegetable Stir Fry",
+    "category": "Asian Vegetarian",
+    "ingredients": "2 cups mixed vegetables (broccoli, carrots, bell peppers, snap peas)\n2 cloves garlic, minced\n1 inch ginger, grated\n2 tbsp soy sauce\n1 tbsp sesame oil\n1 tbsp vegetable oil\n1 tsp cornstarch\n2 tbsp water\n1 tsp sugar\nSesame seeds for garnish\nGreen onions, chopped",
+    "recipe": "1. Mix cornstarch with water to make a slurry, set aside\n2. Heat vegetable oil in a wok or large pan over high heat\n3. Add minced garlic and grated ginger, stir fry for 30 seconds\n4. Add harder vegetables like broccoli and carrots first, stir fry for 2 minutes\n5. Add softer vegetables like bell peppers and snap peas\n6. Stir fry for another 2-3 minutes until vegetables are crisp-tender\n7. Add soy sauce, sesame oil, and sugar, toss well\n8. Pour in cornstarch slurry and stir until sauce thickens\n9. Remove from heat and garnish with sesame seeds\n10. Top with chopped green onions and serve hot with rice"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "recipes": [
+    {
+      "dish_name": "Spaghetti Carbonara",
+      "category": "Italian",
+      "ingredients": "400g spaghetti\n200g pancetta or guanciale, diced\n4 large eggs\n100g Pecorino Romano cheese, grated\n100g Parmesan cheese, grated\nSalt and black pepper to taste\n2 cloves garlic, minced (optional)",
+      "recipe": "1. Bring a large pot of salted water to boil and cook spaghetti according to package directions until al dente\n2. While pasta cooks, fry pancetta in a large skillet over medium heat until crispy, about 8-10 minutes\n3. In a bowl, whisk together eggs, grated cheeses, and plenty of black pepper\n4. Reserve 1 cup of pasta cooking water, then drain the pasta\n5. Remove skillet from heat and add the hot pasta to the pancetta\n6. Quickly pour the egg mixture over the pasta and toss vigorously\n7. Add reserved pasta water a little at a time to create a creamy sauce\n8. Serve immediately with extra cheese and black pepper"
+    },
+    {
+      "dish_name": "Fettuccine Alfredo",
+      "category": "Italian",
+      "ingredients": "500g fettuccine pasta\n1 cup heavy cream\n1/2 cup unsalted butter\n1 1/2 cups Parmesan cheese, freshly grated\n2 cloves garlic, minced\nSalt and white pepper to taste\nFresh parsley for garnish",
+      "recipe": "1. Cook fettuccine in salted boiling water according to package directions until al dente\n2. In a large skillet, melt butter over medium heat\n3. Add minced garlic and sauté for 1 minute until fragrant\n4. Pour in heavy cream and bring to a gentle simmer\n5. Reduce heat to low and gradually add Parmesan cheese, stirring constantly\n6. Continue stirring until sauce is smooth and creamy\n7. Drain pasta and add to the sauce\n8. Toss pasta in the sauce until well coated\n9. Season with salt and white pepper\n10. Garnish with fresh parsley and serve immediately"
+    },
+    {
+      "dish_name": "Penne Arrabbiata",
+      "category": "Italian",
+      "ingredients": "500g penne pasta\n4 tablespoons olive oil\n4 cloves garlic, thinly sliced\n2-3 red chili peppers, chopped (adjust to taste)\n800g canned crushed tomatoes\n1 teaspoon dried oregano\nSalt to taste\nFresh basil leaves\nParmesan cheese for serving",
+      "recipe": "1. Heat olive oil in a large pan over medium heat\n2. Add sliced garlic and chopped chili peppers, sauté for 2 minutes until fragrant\n3. Add crushed tomatoes and oregano\n4. Season with salt and bring to a simmer\n5. Let sauce simmer for 15-20 minutes until slightly thickened\n6. Meanwhile, cook penne in salted boiling water until al dente\n7. Drain pasta and add to the sauce\n8. Toss well to coat the pasta evenly\n9. Remove from heat and stir in fresh basil leaves\n10. Serve hot with grated Parmesan cheese"
+    }
+  ]
+}

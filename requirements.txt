@@ -1,0 +1,6 @@
+google-generativeai
+youtube-transcript-api
+pyforms-gui
+yt-dlp
+requests
+beautifulsoup4
